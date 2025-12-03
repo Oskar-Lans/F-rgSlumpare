@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FärgSlumpare", "FärgSlumpare\FärgSlumpare.csproj", "{FCA2872D-1A50-4CCF-822B-52F87A2D0DCF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FCA2872D-1A50-4CCF-822B-52F87A2D0DCF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FCA2872D-1A50-4CCF-822B-52F87A2D0DCF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FCA2872D-1A50-4CCF-822B-52F87A2D0DCF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FCA2872D-1A50-4CCF-822B-52F87A2D0DCF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B5CDAEE3-8F33-44D2-B96D-C2933E50F8CE}
+	EndGlobalSection
+EndGlobal
